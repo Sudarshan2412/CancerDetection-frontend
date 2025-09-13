@@ -1,12 +1,3 @@
 {
-  "$schema": "https://railway.app/railway.schema.json",
-  "build": {
-    "buildCommand": "composer install --no-dev --optimize-autoloader"
-  },
-  "deploy": {
-    "numReplicas": 1,
-    "sleepApplication": false,
-    "restartPolicyType": "ON_FAILURE",
-    "startCommand": "bash start.sh"
-  }
+  "$schema": "https://railway.app/railway.schema.json"
 }
